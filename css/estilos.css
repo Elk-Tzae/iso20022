@@ -1,0 +1,64 @@
+body {
+background-image:url("../images/2560x1338-iso20022.webp");
+background-size: cover;
+background-attachment: fixed;
+background-repeat: no-repeat;
+background-position: top center;
+text-align:center
+
+}
+
+h1 {
+    background-color: yellow;
+    color: black;
+    border-left-width: 15px;
+    border-left-style: solid;
+    border-left-color: black;
+    
+
+}
+
+img {
+    border: 5px whitesmoke solid;
+    border-radius: 15px;
+    box-shadow: 10px black;
+
+
+}
+
+ul { 
+    list-style-type: none;
+    border: 5px;
+    padding: 5px;
+    
+
+}
+
+li {
+    font-size: 50px;
+    display:inline;
+    border-radius: 15px;
+    border: 5px solid whitesmoke;
+
+    
+    
+
+
+    
+    
+
+}
+
+a {
+    color:rgb(242, 245, 246);    
+    text-shadow:
+     -1px -1px 0 #000,
+     1px -1px 0 #000,
+     -1px 1px 0 #000,
+     1px 1px 0 #000;
+     
+
+    
+    
+    
+}
